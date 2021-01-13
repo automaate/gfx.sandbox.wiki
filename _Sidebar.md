@@ -3,6 +3,8 @@
    *   [Quickstart](Application-QuickStart)
    *   [Demonstrations](Application-Demonstrations)
    *   [Development Process](Application-Development-Process)
+       * [MPLAB X IDE](mplab_development.md)
+       * [IAR X IDE](iar_development.md)
    *   [Migration](Application-Migration)
 * Drivers
    *   [Fundamentals](Driver-Essentials)
