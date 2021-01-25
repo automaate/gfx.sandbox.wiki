@@ -6,7 +6,7 @@ Build an existing Quickstart Project. You’ll start by loading launching IAR Wo
 
 Launch IAR EW for arm.   
 
-![Microchip Technology](images/iar_ide.png)
+![Microchip Technology](images/iar_ide.PNG)
 
 # Load Quickstart into Workspace
 
@@ -14,11 +14,11 @@ Load the quickstart workspace. You have the option of loading any IAR workspace.
 
 Under **File** menu, select **Open Workspace**.
 
-![Microchip Technology](images/iar_open_workspace_menu.png)
+![Microchip Technology](images/iar_open_workspace_menu.PNG)
 
 In the file dialog, select the *.eww* file. In our example, we will use: **legato_qs_e70_xu_tm4301b.IAR**.
 
-![Microchip Technology](images/iar_open_workspace_file.png)
+![Microchip Technology](images/iar_open_workspace_file.PNG)
 
 # Build Quickstart
 
@@ -26,7 +26,7 @@ Build the quickstart workspace.
 
 Under **Project** menu, select **Rebuild All**.
 
-![Microchip Technology](images/iar_rebuild_workspace.png)
+![Microchip Technology](images/iar_rebuild_workspace.PNG)
 
 # Program Quickstart
 
@@ -34,11 +34,11 @@ Build the quickstart workspace. You will have to ensure the debugger drvier is s
 
 Under **Project** menu, select **Options**. Under **Categories**, select **Debugger**. Set **Driver** option to **CMSIS_DAP**. Select **Ok**.
 
-![Microchip Technology](images/iar_set_debugger.png)
+![Microchip Technology](images/iar_set_debugger.PNG)
 
 Under **Project** menu, select **Download and Debug**.
 
-![Microchip Technology](images/iar_debug_workspace.png)
+![Microchip Technology](images/iar_debug_workspace.PNG)
 
 ***
 
