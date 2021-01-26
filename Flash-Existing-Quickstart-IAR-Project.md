@@ -40,6 +40,14 @@ Under **Project** menu, select **Download and Debug**.
 
 ![Microchip Technology](images/iar_debug_workspace.PNG)
 
+# Summary
+
+In this guide, you learned program an an existing quickstart IAR project. The steps were to launch IAR Workbench for ARM, load an existing quickstart application, build an program the project onto your development board.
+
+# Next Step
+
+Go to the next guide in this series to create a new IAR project: [Create New IAR Project](./Create-iar-quickstart-project)
+
 ***
 
 If you are new to MPLAB Harmony, you should probably start with these tutorials:
