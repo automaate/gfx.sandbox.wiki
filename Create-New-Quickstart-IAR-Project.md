@@ -22,7 +22,7 @@ When the **Configuration Database Setup** dialog is displayed, select **Launch**
 
 # Set Compiler Option
 
-MHC can be configured to use one of three compiler options. Under **Configuration Options**, set **Compiler** to **IAR**.
+MHC can be configured to use one of three compiler options. For this project, we will use IAR. Under **Configuration Options**, set **Compiler** to **IAR**.
 
 ![Microchip Technology](images/iar_compiler_option.png)
 
@@ -34,15 +34,29 @@ Load SAM E70 Graphics Template for 4.3 display into workspace. Under **Available
 
 When **Confirm Component Auto-Activation?** dialog is displayed, select **Yes**.
 
+![Microchip Technology](images/cnga_confirm_activation1.png)
+
 When **Confirm Component Auto-Activation?** dialog is displayed for FreeRTOS, select **No**.
 
+![Microchip Technology](images/cnga_no_rtos.png)
+
 When **Confirm Attachment Auto-Connect?** dialog is displayed for maxtouch, select **Yes**.
+
+![Microchip Technology](images/cnga_auto_connect_maxtouch.png)
 
 When **Confirm Component Deactivation?** dialog is displayed , select **Yes**.
 
 When **Confirm Component Auto-Activation?** dialog is displayed for SCM LCC, TWIHS, I2C, and TIME select **Yes**.
 
+![Microchip Technology](images/cnga_confirm_activation2.png)
+
 When **Confirm Attachment Auto-Connect?** dialog is displayed for SCM LCC TMR and I2C, select **Yes**.
+
+![Microchip Technology](images/cnga_confirm_auto_connect.png)
+
+When **Confirm Attachment Auto-Connect?** dialog is displayed for  LCC TMR, select **Yes**.
+
+![Microchip Technology](images/cnga_confirm_auto_connect2.png)
 
 # Create a simply pre-configured graphics design
 
@@ -50,7 +64,9 @@ When **Confirm Attachment Auto-Connect?** dialog is displayed for SCM LCC TMR an
 
  Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard).  Besure to select **start with basic template**.
 
-## Generate IAR project files
+## Generate Harmony3 code and IAR project files
+
+![Microchip Technology](images/generate_code_step2.png)
 
  Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
 
@@ -59,7 +75,6 @@ When **Confirm Attachment Auto-Connect?** dialog is displayed for SCM LCC TMR an
  * legato_quickstart_e70_xult_wqvga.ewp
  * legato_quickstart_e70_xult_wqvga.eww        - IAR project file
  * legato_quickstart_e70_xult_wqvga.h3state
-
 
 
 # Launch Workbench
@@ -102,11 +117,10 @@ Under **Project** menu, select **Download and Debug**.
 
 # Summary
 
-In this guide, you learned program an an existing quickstart IAR project. The steps were to launch IAR Workbench for ARM, load an existing quickstart application, build an program the project onto your development board.
+In this guide, you learned to create a new IAR Harmony3 project. The steps were to launch the standalone version of MHC, create a configuration, and load a preexisting UI design. Then launch IAR Workbench for ARM, load the new quickstart application, build and program the project onto your development board.
 
 # Next Step
 
-Go to the next guide in this series to create a new IAR project: [Create New IAR Project](./Create-iar-quickstart-project)
 
 ***
 
