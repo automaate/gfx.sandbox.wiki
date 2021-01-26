@@ -8,7 +8,7 @@ MHC project can be loaded in stand alone mode.
 
 Launch MHC. Go to MHC folder directory (/<*Harmonypath*>/mhc/) and double click the runmhc.bat file.
 
-![Microchip Technology](images/run_standalone_mhc.PNG)
+![Microchip Technology](images/run_standalone_mhc.png)
 
 Under **File** menu, click **New Configuration**.
 
