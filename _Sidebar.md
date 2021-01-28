@@ -1,10 +1,10 @@
 * Applications
    *   [Fundamentals](Application-Essentials)
-   *   [Quickstart](Application-QuickStart)
-   *   [Demonstrations](Application-Demonstrations)
    *   [Development Process](Application-Development-Process)
        * [MPLAB X IDE](Development-Using-MPLABX)
        * [IAR X IDE](Development-Using-IAR)
+   *   [Quickstart](Application-QuickStart)
+   *   [Demonstrations](Application-Demonstrations)
    *   [Migration](Application-Migration)
 * Drivers
    *   [Fundamentals](Driver-Essentials)

@@ -4,7 +4,7 @@ Create a new Quickstart IAR Project. You’ll start by launching the standalone 
 
 # Launch Stanalone MHC
 
-MHC project can be loaded in stand alone mode.
+MHC project can be loaded in stand-alone mode.
 
 Launch MHC. Go to MHC folder directory (/<*Harmonypath*>/mhc/) and double click the runmhc.bat file.
 
@@ -19,6 +19,8 @@ Set **Project Configuration** options as illustrated:
 ![Microchip Technology](images/mhc_new_project.png)
 
 When the **Configuration Database Setup** dialog is displayed, select **Launch**
+
+<!-- ![Microchip Technology](images/mhc_new_project.png) -->
 
 # Set Compiler Option
 
@@ -62,20 +64,25 @@ When **Confirm Attachment Auto-Connect?** dialog is displayed for  LCC TMR, sele
 
 ![Microchip Technology](images/launch_composer.png)
 
- Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard).  Besure to select **start with basic template**.
+ Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard).  Besure to select **start with basic template** and set your resolution to 480x272 instead of the default.
 
 ## Generate Harmony3 code and IAR project files
+
+Click the generate button icon
+
+![Microchip Technology](images/generate_code_step1.png)
 
 ![Microchip Technology](images/generate_code_step2.png)
 
  Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
 
- MHC will create the IAR project directory **legato_qs_e70_xu_tm4301b.IAR** and create all project Harmony3 files. The follwing files are created:
+ MHC will create the IAR project directory **legato_qs_e70_xu_tm4301b.IAR** and create all Harmony3 project files. The follwing files are created:
 
  * legato_quickstart_e70_xult_wqvga.ewp
  * legato_quickstart_e70_xult_wqvga.eww        - IAR project file
  * legato_quickstart_e70_xult_wqvga.h3state
 
+For more information on IAR file extensions see [IAR file types](https://www.iar.com/support/tech-notes/ide/which-files-should-be-version-controlled/).
 
 # Launch Workbench
 

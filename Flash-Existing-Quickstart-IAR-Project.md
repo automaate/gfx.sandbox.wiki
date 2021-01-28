@@ -10,13 +10,14 @@ Launch IAR EW for arm.
 
 # Load Quickstart into Workspace
 
-Load the quickstart workspace. You have the option of loading any IAR workspace. In this example we will load  **legato_qs_e70_xu_tm4301b.IAR**.
+Load the quickstart workspace. You have the option of loading any IAR workspace. In this example we will load  [legato_qs_e70_xu_tm4301b.IAR](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/tree/master/apps/legato_quickstart).
 
 Under **File** menu, select **Open Workspace**.
 
 ![Microchip Technology](images/iar_open_workspace_menu.PNG)
 
-In the file dialog, select the *.eww* file. In our example, we will use: **legato_qs_e70_xu_tm4301b.IAR**.
+In the file dialog, select the *.eww* file. In our example, we will use:
+[legato_qs_e70_xu_tm4301b.IAR](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/tree/master/apps/legato_quickstart)
 
 ![Microchip Technology](images/iar_open_workspace_file.PNG)
 
@@ -42,11 +43,11 @@ Under **Project** menu, select **Download and Debug**.
 
 # Summary
 
-In this guide, you learned program an an existing quickstart IAR project. The steps were to launch IAR Workbench for ARM, load an existing quickstart application, build an program the project onto your development board.
+In this guide, you learned to program an existing quickstart IAR project. The steps were to launch IAR Workbench for ARM, load an existing quickstart application, build an program the project onto your development board.
 
 # Next Step
 
-Go to the next guide in this series to create a new IAR project: [Create New IAR Project](./Create-iar-quickstart-project)
+Go to the next guide in this series to create a new IAR project: [Create New IAR Project](./Create-New-Quickstart-IAR-Project)
 
 ***
 
