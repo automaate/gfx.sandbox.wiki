@@ -21,12 +21,12 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit [
 
 Harmony3 supports the following development environments:
 
-* [MPLAB X IDE](Development-Using-MPLABX)
-* [IAR X IDE](Development-Using-IAR)
+* [MPLAB X IDE](Development-Using-MPLABX) - Supported for Microchip PIC32 and SAM devices. 
+* [IAR X IDE](Development-Using-IAR) - Supported only for Microchip SAM MCU and MPU devices.
 
 ## New Project or Configuration
 
-The process of establishing an MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone version of [MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Both tools provide an easy step by step method for establishing your graphics application for Microchip 32-bit MCU or MPU. 
+The process of establishing an MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone version of [MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki) for both [IAR](https://www.iar.com/iar-embedded-workbench) and XC32 compilers. Both tools provide an easy step by step method for establishing your graphics application for Microchip 32-bit MCU or MPU. 
 
 MHC establishes a project file for each application, it is: `harmony.prj`. The harmony.prj is used to store the device name, dependent Harmony package information, as well as C-compliant source code to be used during compilation.
 

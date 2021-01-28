@@ -29,4 +29,4 @@ The MPLAB Harmony Configurator (MHC) is a time-saving hardware configuration uti
 
 ## Create a new Quickstart MPLABX project
 
-* [Create New MPLABX Project](./Create-New-Quickstart-MPLBAX-Project)
+* [Create New MPLABX Project](./Create-New-Quickstart-MPLABX-Project)
