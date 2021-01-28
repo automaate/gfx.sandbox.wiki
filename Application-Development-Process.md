@@ -10,11 +10,19 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit [
 
 # MPLAB Harmony Graphics Suite Development Process
 
+* Development Tools
 * New Project Creation
 * Configuration
 * Composing
 * Display Managing
 * Generation
+
+## New Project or Configuration
+
+Harmony3 supports the following development environments:
+
+* [MPLAB X IDE](Development-Using-MPLABX)
+* [IAR X IDE](Development-Using-IAR)
 
 ## New Project or Configuration
 
