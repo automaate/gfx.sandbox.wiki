@@ -17,7 +17,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit [
 * Display Managing
 * Generation
 
-## New Project or Configuration
+## Development Environments
 
 Harmony3 supports the following development environments:
 
