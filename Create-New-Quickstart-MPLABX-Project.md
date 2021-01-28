@@ -24,13 +24,13 @@ Set **Framework Path:** to your Harmony v3 root installation directory. This pat
 
 ### Project Settings
 
-Set **Location:** field to `C:\microchip\harmony\v3`. Set **Folder:** field to `same70`. This will be the name of the MPLAB X project folder configured for SAM E70. Set **Name:** field to `my_board`. This will be the name of your application displayed in MPLAB X. Click **Next**.
+Set **Location:** field to `C:\microchip\harmony\v3`. Set **Folder:** field to `legato_quickstart_e70_xult_wqvga`. This will be the name of the MPLAB X project folder configured for SAM E70. Set **Name:** field to `legato_qs_e70_xu_tm4301b`. This will be the name of your application displayed in MPLAB X. Click **Next**.
 
-![Microchip Technology](images/sam70_newprj3.png)
+![Microchip Technology](images/new_project_namelocation.png)
 
 ### Configuration Settings
 
-Set **Name:** field to `same70`. This will create a sam_e70 folder for configuration settings. Select for **Device Family:** drop down, `ATSAM`. This optional step helps narrow the possible Device Filters selections to AT SAM. Select for **Device Filter:** `same70`. This optional step helps narrow the possible Target Device selections to only this family. Select for **Target Device:** drop down, `ATSAME70Q21B`. Click **Finish**.
+Set **Name:** field to `legato_qs_e70_xu_tm4301b`. This will create a legato_qs_e70_xu_tm4301b folder for configuration settings. Select for **Device Family:** drop down, `ATSAM`. This optional step helps narrow the possible Device Filters selections to AT SAM. Select for **Device Filter:** `same70`. This optional step helps narrow the possible Target Device selections to only this family. Select for **Target Device:** drop down, `ATSAME70Q21B`. Click **Finish**.
 
 ![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
@@ -59,19 +59,9 @@ The following will be displayed after project is loaded into MPLAB X.
 ![Microchip Technology](images/cnga_project_graph1.png)
 
 
-Using MHC, under **File** menu, click **New Configuration**.
-
-![Microchip Technology](images/mhc_new_configuration.png)
-
-Set **Project Configuration** options as illustrated:
-
-![Microchip Technology](images/mhc_new_project.png)
-
-When the **Configuration Database Setup** dialog is displayed, select **Launch**
-
 # Set Compiler Option
 
-MHC can be configured to use one of three compiler options. For this MPLAB X project, we will use XC32. Under **Configuration Options**, set **Compiler** to **XC32**.
+MHC can be configured to use one of three compiler options. For this MPLAB X project, we will use XC32. Select **System** component. Under **Configuration Options** window, expand **Device & Project Configuration**, expand **Project Configuration**, expand **Tool Chain Selections**, set **Compiler** to **XC32**.
 
 ![Microchip Technology](images/xc32_compiler_option.png)
 
@@ -107,13 +97,13 @@ When **Confirm Attachment Auto-Connect?** dialog is displayed for  LCC TMR, sele
 
 ![Microchip Technology](images/cnga_confirm_auto_connect2.png)
 
-# Create a simply pre-configured graphics design
+# Create a simple pre-configured graphics UI design
 
 ![Microchip Technology](images/launch_composer.png)
 
  Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard).  Besure to select **start with basic template**.
 
-## Generate Harmony3 code and IAR project files
+## Generate Harmony3 code and project files
 
 ![Microchip Technology](images/generate_code_step2.png)
 
@@ -136,10 +126,8 @@ Set project properties. Right mouse click on the project’s name and bring up t
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
 * Under **Hardware Tool**, select `EDBG`. 
-* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
+* Under **Compiler Toolchain**, select XC32 compiler `V2.50` or earlier. 
 * Click OK.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
 Select **Run Main Project**. This button will build, program, and run the application.
 
@@ -147,7 +135,7 @@ Select **Run Main Project**. This button will build, program, and run the applic
 
 # Summary
 
-In this guide, you learned to create a new IAR Harmony3 project. The steps were to launch the standalone version of MHC, create a configuration, and load a preexisting UI design. Then launch IAR Workbench for ARM, load the new quickstart application, build and program the project onto your development board.
+In this guide, you learned to create a new MPLABX Harmony3 project. The steps were to launch MPLABX IDE, create a new Harmony3 project, launch MHC, set MPLABX as the compiler, create project configuration, launch composer, create a UI design, generate, build and program your project.
 
 # Next Step
 

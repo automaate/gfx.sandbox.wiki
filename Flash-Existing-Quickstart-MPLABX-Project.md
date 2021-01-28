@@ -14,9 +14,9 @@ Load the quickstart project. You have the option of loading any MPLABX project. 
 
 Under **File** menu, select **Open Project**.
 
-![Microchip Technology](images/mplabx_open_select.png)
+<!--![Microchip Technology](images/mplabx_open_select.png)-->
 
-In the file dialog, select the *.X* file. In our example, we will use: **legato_qs_e70_xu_tm4301b.X**.
+In the file dialog, select project *.X* file. In our example, we will use: **legato_qs_e70_xu_tm4301b.X**.
 
 ![Microchip Technology](images/mplabx_open_project.png)
 
