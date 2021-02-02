@@ -1,8 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Changing Ui Orientation
 
-*How-To Change UI Orientation* is the starting point for learning to produce a UI orientation of 90, 180 or 270 degrees.The default orientation for most designs is 0.
+*Change UI Orientation* is the starting point for learning to establish a UI presentation at 90, 180 or 270 degrees. The default orientation for many designs is 0.
 
-The UI orientation represents the physical orientation of the display. For example, the UI orientation of a portrait device will have a short width and longer height. The UI orientation of a landscape device will have a longer width and a shorter height.
+The UI orientation does not always represent the physical orientation of the display. For example, the UI orientation of a portrait hardware display will have a short width and longer height. The UI orientation of a landscape hardware display will have a longer width and a shorter height. It is possible to change UI rendering to support an orientation that does not match the physical hardware.
 
 Orientation setting is controlled by MHC and the graphics composure utilities. No coding is required to configure the UI orientation.
 
