@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How-To Change Ui Orientation
+# ![Microchip Technology](images/mhgs.png) Changing Ui Orientation
 
 *How-To Change UI Orientation* is the starting point for learning to produce a UI orientation of 90, 180 or 270 degrees.The default orientation for most designs is 0.
 
@@ -38,17 +38,19 @@ For specific configuration see the How-To guides below.
 
 ## Graphics Composer
 
-Legato Graphics Composer provides orientation support for UI designs using display drivers that have no orientation support. This is called software orientation support. For example, the LCC and GLCD software-based display driver components have no orientation support.
+Legato Graphics Composer provides software orientation support for UI designs using display drivers that have no orientation support. For example, the LCC and GLCD integrated display driver components have no orientation support. The only option for orientation changes are accomplished using Composer.
 
-To set orientation via graphics componser. Launch graphics composer
+To set orientation via graphics composer you will launch graphics composer.
 
 ![Microchip Technology](images/launch_composer.png)
 
 # How-To Guides
 
-* [Orientation for LCC Display Driver](Setting-Orientation-LCC-Display-Driver)
-* [Orientation for GLCD Display Driver](Setting-Orientation-GLCD-Display-Driver)
-* [Orientation for External Display Driver](Setting-Orientation-External-Display-Driver)
+The guides below demonstrate orientation configuration by leveraging an existing released application to illustrate how to transition from a default to a new orientation.
+
+* [Set 90 Degree Orientation - LCC Display Driver](Setting-Orientation-LCC-Display-Driver)
+* [Set 270 Degree Orientation - GLCD Display Driver](Setting-Orientation-GLCD-Display-Driver)
+* [Set 90 Degree Orientation = External Display Driver](Setting-Orientation-External-Display-Driver)
 
 
 ***
