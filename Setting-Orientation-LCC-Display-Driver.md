@@ -62,9 +62,7 @@ Select **Library Settings** tab. **Input Orientation** to **90** and **Software 
 
 # Rearrange pre-configured graphics UI design
 
-![Microchip Technology](images/launch_composer.png)
-
- Reposition the UI widgets to align to the new orientation. 
+ Reposition the existing landscape UI widgets to align to the new portrait orientation. 
  
  ![Microchip Technology](images/orient_ui_design.png)
  
