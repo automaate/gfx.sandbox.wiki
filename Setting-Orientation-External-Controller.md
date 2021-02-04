@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Setting Orientation for LE External Controller
+# ![Microchip Technology](images/mhgs.png) Setting Orientation for LE External Controller (ILI9488)
 
 Set orientation for the ILI9488 external display controller using the LE External Controller component. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 

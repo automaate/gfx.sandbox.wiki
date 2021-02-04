@@ -4,25 +4,25 @@ Changing UI Orientation is the starting point for learning to produce a Microchi
 
 The UI orientation does not always have to represent the physical orientation of the display. For example, the UI orientation of a portrait hardware display will have a short width and longer height. The UI orientation of a landscape hardware display will have a longer width and a shorter height. It is possible to change UI rendering to support an orientation that does not match the physical hardware. This guide will help to illustrate the required changes.
 
-Orientation setting is configured through MHC and the graphics Composer utilities; it is ultimately controlled by the Legato library and specific display controllers. No coding is required to configure the UI orientation for Microchip supported hardware.
+Orientation setting is configured through MHC and the graphics Composer utilities, and is ultimately controlled by the Legato library and/or specific display controllers. No coding is required to configure the UI orientation for Microchip supported hardware.
 
 ## Software Method
 
-LCC, LCDC and GLCD integrated controllers' orientation can be managed in software through the Legato library. The setting is configured via the Graphics Composer. 
+Orientation for LCC, LCDC and GLCD integrated controllers can be managed in software through the Legato library. The setting is configured via the Graphics Composer. 
 
 ## Hardware Method
 
-External controllers can be managed using the Software Method.  However, they also have the added option to be managed via settings in the MHC LE External Controller component instead.
+Orientation for an external controller can be managed in hardware through the settings in the MHC LE External Controller component. If no hardware facilities are used, the orientation management fallback is the software method above.
 
-Changes to orientation are not dynamic. These changes are set at configuration time and are not runtime accessible.
+Changes to orientation are not dynamic. These changes are set at initialization and are not runtime accessible.
 
 # MHC - Microchip Harmony Configurator
 
 MHC, the primary tool used to configure a Harmony project, provides components and tools to configure the display configuration. These are:
 
-* GFX Core LE component
-* LE Exteranl Controller component
-* Graphics Composer UI designer
+* GFX Core LE Component
+* Graphics Composer UI Designer
+* LE External Controller Component
 
 ## GFX Core LE
 
@@ -38,7 +38,6 @@ Legato Graphics Composer provides software orientation support for UI designs us
 
 Graphics Composer also supports changing the touch input orientation. As the UI changes, the touch would also need to be aligned to respond to touch events.
 
-
 To set orientation via graphics composer you will launch graphics composer. 
 
 ![Microchip Technology](images/launch_composer.png)
@@ -47,16 +46,15 @@ All settings can be found under **Project->Project Settings** menu option. You w
 
 ![Microchip Technology](images/orient_proj_settings.png)
 
-
 ## LE External Controller Component (Hardware Method)
 
 LE External Controller component contain configuration settings for a variety of display drivers. This component supports orientation for ILI9488 and SSD1963 display controllers. Configuring orientation all supported controllers are detailed in the how-to guides below. 
 
-To set orientation via an LE display driver component. Click the LE Display Driver Component. For example, the image below illustrates the Configuration Options for ILI9488 External Controller Component. 
+To set orientation via an LE display driver component. Click the LE Display Driver Component. For example, the image below illustrates the **Configuration Options** for ILI9488 External Controller Component. 
 
 ![Microchip Technology](images/orient_le_display_driver.png)
 
-For specific configuration see the How-To guides below.
+For specific controller configuration see the How-To guides below.
 
 # How-To Guides
 
@@ -64,7 +62,7 @@ The guides below demonstrate orientation configuration by leveraging an existing
 
 * [LCC Display Driver - 90 degree orientation (Software Method)](Setting-Orientation-LCC-Display-Driver)
 * [GLCD Display Driver - 90 degree orientation (Software Method))](Setting-Orientation-GLCD-Display-Driver)
-* [External Controller - 270 degree orientation (Hardware Method)](Setting-Orientation-External-Controller)
+* [External Controller (ILI9488) - 270 degree orientation (Hardware Method)](Setting-Orientation-External-Controller)
 
 
 ***
