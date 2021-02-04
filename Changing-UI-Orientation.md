@@ -50,7 +50,11 @@ All settings can be found under **Project->Project Settings** menu option. You w
 
 ![Microchip Technology](images/orient_proj_settings.png)
 
+Display settings define the orientation of the UI design relative to the default hardware representation.
+
 ![Microchip Technology](images/orient_display_settings.png)
+
+Library settings define the software orientation of how the graphics is rendered. It also defines the software orientation of touch inputs. If your hardware supports UI and touch orientation, you may not need to use all of these settings.
 
 ![Microchip Technology](images/orient_library_settings.png)
 
