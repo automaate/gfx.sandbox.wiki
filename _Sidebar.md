@@ -21,8 +21,7 @@
        *   [JPEG Decoding](Managing-Memory-For-JPEG-Decoding)
        *   [PNG Decoding](Managing-Memory-For-PNG-Decoding)
    *   [Dynamic Strings](How-to-Show-Dynamic-Labels)
-   *   [Display Orientation](How-to-Change-UI-Orientation)
-       *   [Orientation for LCC Apps](Setting-Orientation-LCC-Display-Driver)
+   *   [Display Orientation](Changing-UI-Orientation)
 * Troubleshooting
    *   [FAQ](Troubleshooting-FAQ)
 * Release
