@@ -50,6 +50,10 @@ All settings can be found under **Project->Project Settings** menu option. You w
 
 ![Microchip Technology](images/orient_proj_settings.png)
 
+![Microchip Technology](images/orient_display_settings.png)
+
+![Microchip Technology](images/orient_library_settings.png)
+
 
 # How-To Guides
 
