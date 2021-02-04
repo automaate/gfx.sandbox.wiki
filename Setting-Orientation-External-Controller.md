@@ -1,8 +1,8 @@
-# ![Microchip Technology](images/mhgs.png) Setting Orientation for External Display Controller Driver
+# ![Microchip Technology](images/mhgs.png) Setting Orientation for LE External Controller
 
-Set orientation for UI design on LCC Display Driver. You’ll start by launching MPLABX IDE, launch a quickstart Harmony3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
+Set orientation for the ILI9488 external display controller using the LE External Controller component. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
-The quickstart application we will use is release for 270 orientation. This guide will transition the application to 90 degree.
+You will transition a quickstart application at 0 degree orientation. This guide will transition the application to 90 degree orientation.
 
 # Launch MPLABX
 
@@ -12,7 +12,8 @@ Launch MPLABX on your development PC.
 
 # Load Quickstart into Workspace
 
-Load the quickstart project. You have the option of loading any MPLABX project. In this example we will load  **legato_qs_e54_cult_cpro_parallel.X**.
+Load the quickstart project. You have the option of loading any MPLABX project. In this example we will load  
+[legato_qs_e54_cult_cpro_parallel.X](https://bitbucket.microchip.com/projects/MH3/repos/gfx_apps_sam_d5x_e5x/browse/apps/legato_quickstart/firmware/legato_qs_e54_cult_cpro_parallel.X)
 
 Under **File** menu, select **Open Project**.
 
@@ -24,16 +25,16 @@ In the file dialog, select project *.X* file. In our example, we will use: **leg
 
 ## Launch MHC
 
-This is an external controller based design. For many external controllers orientation is managed by a set of control register commands. These commands are also called flip or rotate. The LE External Controller component supports the sending of orientation commands to the display controller. This project uses an external ILI9488 display controller. You will change initialization for the **Memory Access Control** register. ILI9488 supports:
+This is an external controller based design. For many external controllers orientation is managed by a set of control register commands. These commands are also called flip or rotate. The LE External Controller component supports the sending of orientation commands to the display controller. This project uses an external ILI9488 display controller. You will change the ILI9488 controller initialization for orientation using the **Memory Access Control** register. 
 
-| --- | --- |
-|  Orientation |   Memory Access Control Value   |
+The table below describes the ILI9488 memory access control support for orientation:
+
+|  Orientation Mode |   Memory Access Control Value   |
 |-----| --- |
 | Portrait 0 Degree | 0x48 |
 | Landscape 90 Degree | 0x28 |
 | Portrait  180 Degree | 0x88 |
 | Landscape 270 Degree | 0xE8 |
-
 
 To change the memory access control, launch MHC from MPLABX. 
 
@@ -41,11 +42,11 @@ To change the memory access control, launch MHC from MPLABX.
 
 MHC can also be launched in stand-alone mode. Go to MHC folder directory (/<*Harmonypath*>/mhc/) and double click the runmhc.bat file.
 
-Click the **LE External Controller** component. Click **Configuration Options**  and expand **Initialization Settings**. Expand **CMD[3]** and **Number of Parameters**. Set PARAM[0] to **0xE8**.
+Click the **LE External Controller** component. Click **Configuration Options**  and expand **Initialization Settings**. Expand **CMD[3]** and **Number of Parameters**. Set **PARAM[0]** to **0xE8**.
 
 ## Launch Composer
 
-Composer will be used to set the UI display size to landscape. There is no need to change the library settings, otherwise the library will attempt to override the display controller. Composer settings should remain at 0 orientation. The display controller is responsible for orientation. 
+Composer will be used to set the UI display size to landscape. There is no need to change the library settings, otherwise the library will attempt to override the display controller. Composer settings should remain at 0 orientation. The display controller  is now responsible for orientation. 
 
 ![Microchip Technology](images/lcug_launch_composer.png)
 
@@ -65,27 +66,29 @@ Select **Library Settings** tab. **Input Orientation** to **0** and **Software R
 
 # Rearrange pre-configured graphics UI design
 
- Reposition the existing landscape UI widgets to align to the new portrait orientation. 
+ Reposition the existing landscape UI widgets to align to the new portrait orientation. An example is illustrated below:
  
- ![Microchip Technology](images/orient_ui_design.png)
+ ![Microchip Technology](images/orient_ili9488_ui.png)
  
  Note: The backgroundPanel widget size should be modified as illustrated:
 
-![Microchip Technology](images/orient_backgroundpanel.png)
+![Microchip Technology](images/orient_panel_widget.png)
 
-## Generate Harmony3 code and project files
+## Generate Harmony v3 code and project files
+
+Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
+
+![Microchip Technology](images/generate_code_step1.png)
 
 ![Microchip Technology](images/generate_code_step2.png)
 
- Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
-
 # Build Quickstart
 
-Build the quickstart workspace.
+Build the quickstart project.
 
-Under **Project** menu, select **Rebuild All**.
+On the MPLABX menu tab, select  ![Microchip Technology](images/build.png).
 
-![Microchip Technology](images/iar_rebuild_workspace.PNG)
+![Microchip Technology](images/clean_and_build_icon.png)
 
 # Program Quickstart
 
@@ -95,7 +98,7 @@ Select **Run Main Project**. This button will build, program, and run the applic
 
 # Summary
 
-In this guide, you learned to set a 90 degree orientaion for a external based design. You started with a 0 degree orientation project, configured it for 90 degree orientation and repositioned the widgets.  The steps were to launch MPLABX IDE, launch an existing quickstart LCC Harmony3 project, launch MHC, open Composer and set 90 degree orientation, modify UI design, generate, build and program your project.
+In this guide, you learned to set 270 degree orientation using the LE External Controller component for an external ILI9488 display controller quickstart project. You started with a 0 degree orientation, configured it for 270 degree orientation and repositioned the widgets.  The steps were to launch MPLABX IDE, open an existing quickstart ILI9488 display controller based Harmony3 project, launch MHC, open Composer and set 270 degree orientation, modify UI design, generate, build and program your project.
 
 # Next Step
 

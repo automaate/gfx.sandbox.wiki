@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Setting Orientation for GLCD Display Driver
 
-Set orientation for UI design on GLCD Display Driver. The guide steps through the changing of a 0 degree orientation reference demo to a 90 degree orientation. You’ll start by launching MPLABX IDE, launch a quickstart Harmony3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
+Set orientation for UI design on GLCD Display Driver. The guide steps through the changing of a 0 degree orientation reference demo to a 90 degree orientation. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
 # Launch MPLABX
 
@@ -10,7 +10,7 @@ Launch MPLABX on your development PC.
 
 # Load Quickstart into Workspace
 
-Load the quickstart project. You have the option of loading any MPLABX project. In this example we will load  **legato_qs_mzda_cu_tm4301b.X**. 
+Load the quickstart project. You have the option of loading any MPLABX project. In this example we will load  [legato_qs_mzda_cu_tm4301b.X](https://bitbucket.microchip.com/projects/MH3/repos/gfx_apps_pic32mz_da/browse/apps/legato_quickstart/firmware/legato_qs_mzda_cu_tm4301b.X). 
 
 Under **File** menu, select **Open Project**.
 
@@ -60,19 +60,23 @@ Select **Library Settings** tab. **Input Orientation** to **90** and **Software 
 
 ![Microchip Technology](images/orient_backgroundpanel.png)
 
-## Generate Harmony3 code and project files
+## Generate Harmony v3 code and project files
 
 ![Microchip Technology](images/generate_code_step2.png)
 
- Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
+Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
+
+![Microchip Technology](images/generate_code_step1.png)
+
+![Microchip Technology](images/generate_code_step2.png) 
 
 # Build Quickstart
 
-Build the quickstart workspace.
+Build the quickstart project.
 
-Under **Project** menu, select **Rebuild All**.
+On the MPLABX menu tab, select  ![Microchip Technology](images/build.png).
 
-![Microchip Technology](images/iar_rebuild_workspace.PNG)
+![Microchip Technology](images/clean_and_build_icon.png)
 
 # Program Quickstart
 
@@ -82,7 +86,7 @@ Select **Run Main Project**. This button will build, program, and run the applic
 
 # Summary
 
-In this guide, you learned to set a 90 degree orientaion for a LCC based design. You started with a 0 degree orientation project, configured it for 90 degree orientation and repositioned the widgets.  The steps were to launch MPLABX IDE, launch an existing quickstart LCC Harmony3 project, launch MHC, open Composer and set 90 degree orientation, modify UI design, generate, build and program your project.
+In this guide, you learned to set a 90 degree orientation using the MPLABX Harmony Graphics Suite Composer tool for an GLCD based quickstart project. You started with a 0 degree orientation project, configured it for 90 degree orientation and repositioned the widgets. The steps were to launch MPLABX IDE, launch an existing quickstart GLCD Harmony v3 project, launch MHC, open Composer and set 90 degree orientation, modify UI design, generate, build and program your project.
 
 # Next Step
 
