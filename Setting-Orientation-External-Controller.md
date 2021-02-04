@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Setting Orientation for LE External Controller (ILI9488)
 
-Set orientation for the ILI9488 external display controller using the LE External Controller component. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
+Set orientation for a ILI9488 external display controller based design. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
 You will transition a quickstart application at 0 degree orientation. This guide will transition the application to 90 degree orientation.
 
@@ -21,7 +21,7 @@ Under **File** menu, select **Open Project**.
 
 In the file dialog, select project *.X* file. In our example, we will use: **legato_qs_e54_cult_cpro_parallel.X**.
 
-![Microchip Technology](images/mplabx_open_project.png)
+![Microchip Technology](images/mplabx_open_e54_project.png)
 
 ## Launch MHC
 
@@ -98,7 +98,7 @@ Select **Run Main Project**. This button will build, program, and run the applic
 
 # Summary
 
-In this guide, you learned to set 270 degree orientation using the LE External Controller component for an external ILI9488 display controller quickstart project. You started with a 0 degree orientation, configured it for 270 degree orientation and repositioned the widgets.  The steps were to launch MPLABX IDE, open an existing quickstart ILI9488 display controller based Harmony3 project, launch MHC, open Composer and set 270 degree orientation, modify UI design, generate, build and program your project.
+In this guide, you learned to set 270 degree orientation using the LE External Controller component for an external ILI9488 display controller quickstart project. You started with a 0 degree orientation, configured it for 270 degree orientation and repositioned the widgets.  The steps were to launch MPLABX IDE, open an existing quickstart ILI9488 display controller based Harmony v3 project, launch MHC, open Composer and set 270 degree orientation, modify UI design, generate, build and program your project.
 
 # Next Step
 

@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Setting Orientation for LCC Display Driver
 
-Set orientation for UI design on LCC Display Driver. You’ll start by launching MPLABX IDE, launch a quickstart Harmony3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
+Set orientation for an LCC Display Driver based UI design. You’ll start by launching MPLABX IDE, launch a quickstart Harmony3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
 # Launch MPLABX
 

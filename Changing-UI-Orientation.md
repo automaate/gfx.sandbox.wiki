@@ -58,7 +58,7 @@ For specific controller configuration see the How-To guides below.
 
 # How-To Guides
 
-The guides below demonstrate orientation configuration by leveraging an existing released application to illustrate how to transition from a default to a new orientation.
+The guides below demonstrate orientation configuration by leveraging an existing released application to illustrate how to change orientation.
 
 * [LCC Display Driver - 90 degree orientation (Software Method)](Setting-Orientation-LCC-Display-Driver)
 * [GLCD Display Driver - 90 degree orientation (Software Method))](Setting-Orientation-GLCD-Display-Driver)

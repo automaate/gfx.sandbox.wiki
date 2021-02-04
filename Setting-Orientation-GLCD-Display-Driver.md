@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Setting Orientation for GLCD Display Driver
 
-Set orientation for UI design on GLCD Display Driver. The guide steps through the changing of a 0 degree orientation reference demo to a 90 degree orientation. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
+Set orientation for an GLCD Display Driver based UI design. The guide steps through the changing of a 0 degree orientation reference demo to a 90 degree orientation. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
 # Launch MPLABX
 
