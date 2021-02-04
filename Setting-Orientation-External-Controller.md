@@ -4,13 +4,13 @@ Set orientation for a ILI9488 external display controller based design. You’ll
 
 You will transition a quickstart application at 0 degree orientation. This guide will transition the application to 90 degree orientation.
 
-# Launch MPLABX
+# Launch MPLABX IDE
 
 Launch MPLABX on your development PC.   
 
 ![Microchip Technology](images/mplabx_ide.png)
 
-# Load Quickstart into Workspace
+# Load Quickstart into IDE
 
 Load the quickstart project. You have the option of loading any MPLABX project. In this example we will load  
 [legato_qs_e54_cult_cpro_parallel.X](https://bitbucket.microchip.com/projects/MH3/repos/gfx_apps_sam_d5x_e5x/browse/apps/legato_quickstart/firmware/legato_qs_e54_cult_cpro_parallel.X)

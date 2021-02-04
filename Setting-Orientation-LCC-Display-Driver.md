@@ -2,13 +2,13 @@
 
 Set orientation for an LCC Display Driver based UI design. You’ll start by launching MPLABX IDE, launch a quickstart Harmony3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
-# Launch MPLABX
+# Launch MPLABX IDE
 
 Launch MPLABX on your development PC.   
 
 ![Microchip Technology](images/mplabx_ide.png)
 
-# Load Quickstart into Workspace
+# Load Quickstart into IDE
 
 Load the quickstart project. You have the option of loading any MPLABX project. In this example we will load  [legato_qs_e70_xu_tm4301b.X](https://bitbucket.microchip.com/projects/MH3/repos/gfx_apps_sam_e70_s70_v70_v71/browse/apps/legato_quickstart/firmware/legato_qs_e70_xu_tm4301b.X).
 
