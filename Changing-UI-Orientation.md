@@ -4,11 +4,11 @@ Changing UI Orientation is the starting point for learning to produce a Microchi
 
 The UI orientation does not always have to represent the physical orientation of the display. For example, the UI orientation of a portrait hardware display will have a short width and longer height. The UI orientation of a landscape hardware display will have a longer width and a shorter height. It is possible to change UI rendering to support an orientation that does not match the physical hardware. This guide will help to illustrate the required changes.
 
-Orientation setting is configured through MHC and the graphics Composer utilities, and is ultimately controlled by the Legato library and/or specific display controllers. No coding is required to configure the UI orientation for Microchip supported hardware.
+Orientation setting is configured through MHC and the Graphics Composer utilities, and is ultimately controlled by the Legato library and/or specific display controllers. No coding is required to configure the UI orientation for Microchip supported hardware.
 
 ## Software Method
 
-Orientation for LCC, LCDC and GLCD integrated controllers can be managed in software through the Legato library. The setting is configured via the Graphics Composer. 
+Orientation for LCC, LCDC and GLCD integrated controllers is only managed in software through the Legato library. The settings are configured via the Graphics Composer. 
 
 ## Hardware Method
 
