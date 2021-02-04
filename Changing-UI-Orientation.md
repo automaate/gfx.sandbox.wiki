@@ -1,12 +1,12 @@
-# ![Microchip Technology](images/mhgs.png) Changing Ui Orientation
+# ![Microchip Technology](images/mhgs.png) Changing UI Orientation
 
-*Change UI Orientation* is the starting point for learning to establ0ish a UI presentation at 0, 90, 180 or 270 degrees. The default orientation for many designs is the physical hardware orientation of the display as manufactored.
+Changing UI Orientation is the starting point for learning to produce a Microchip Harmony Graphics Suite UI design at 0, 90, 180 or 270 degrees. The default orientation for many designs is the physical hardware orientation of the display as manufactored.
 
-The UI orientation does not always represent the physical orientation of the display. For example, the UI orientation of a portrait hardware display will have a short width and longer height. The UI orientation of a landscape hardware display will have a longer width and a shorter height. It is possible to change UI rendering to support an orientation that does not match the physical hardware.
+The UI orientation does not always have to represent the physical orientation of the display. For example, the UI orientation of a portrait hardware display will have a short width and longer height. The UI orientation of a landscape hardware display will have a longer width and a shorter height. It is possible to change UI rendering to support an orientation that does not match the physical hardware. This guide will help to illustrate the required changes.
 
-Orientation setting is configured through MHC and the graphics Composer utilities; it is controlled by Legato library and display controllers. No coding is required to configure the UI orientation for our supported hardware.
+Orientation setting is configured through MHC and the graphics Composer utilities; it is ultimately controlled by the Legato library and specific display controllers. No coding is required to configure the UI orientation for Microchip supported hardware.
 
-You will use graphics Composer settings for most integrated-display controllers such as: LCC and GLCD using graphics composer. You will use MHC LE Display Driver component settings for external display controllers. In some cases you will need both MHC LE Display Driver components and graphics Composer to produce the desired UI display orientation.
+LCC and GLCD integrated controller's orientation is managed in software through the Legato library. The software is configured via the Graphics Composer based on user settings. For external controllers, you will use MHC LE Display Driver component settings to manage orientation. In some cases you will need both MHC LE Display Driver components and graphics Composer to produce the desired UI display orientation.
 
 Changes to orientation are not dynamic. These changes are not runtime accessible.
 
@@ -14,13 +14,13 @@ Changes to orientation are not dynamic. These changes are not runtime accessible
 
 MHC, the primary tool used to configure a Harmony project, provides components and tools to configure the display configuration. These are:
 
-* GFX Core LE
+* GFX Core LE component
 * LE Display Driver components
 * Graphics Composer UI designer
 
 ## GFX Core LE
 
-The GFX Core LE located in the project graph, contains **Display Settings**. These settings define the physical layout of the display and its orientation. This is usually defines the factory setting of the display. Note: Do not change these values when configuring UI orientation.
+The GFX Core LE component, located in the project graph, contains **Display Settings**. These settings define the physical layout of the display and its orientation; it is the factory setting of the display. Note: Do not change display settings when configuring UI orientation.
 
 The following image illustrates a physical display of size 480x272 with default orientation of 0 degrees. This is considered a landscape WQVGA display.
 
@@ -28,7 +28,7 @@ The following image illustrates a physical display of size 480x272 with default 
 
 ## LE Display Driver Components
 
-LE Display Driver Components contain configuration settings for a variety of display drivers. There is a separate component for each integrated display driver supported. It is essentially a general component for a class of external display drivers. Configuring orientation for these components are detailed is the how-to guides below. 
+LE Display Driver Components contain configuration settings for a variety of display drivers. There is a separate component for each integrated display driver supported.  The LE External Display Driver component a general component for a class of external display drivers. Today, this component supports orientation for ili9488 and SSD1963 display controllers. Configuring orientation all supported controllers are detailed in the how-to guides below. 
 
 To set orientation via an LE Display Driver Component. Click the LE Display Driver Component. For example, the image below illustrates the Configuration Options for ili9488 External Controller Component. 
 
@@ -38,9 +38,9 @@ For specific configuration see the How-To guides below.
 
 ## Graphics Composer
 
-Legato Graphics Composer provides software orientation support for UI designs using display drivers that have no orientation support. For example, the LCC and GLCD integrated controllers have no orientation support. Therefore, the only orientation changes are accomplished using Composer.
+Legato Graphics Composer provides software orientation support for UI designs using display drivers that have no orientation support. For example, the LCC and GLCD integrated controllers have no orientation support. Therefore, orientation changes are accomplished using Composer.
 
-Composer also supports changing the touch input orientation. As the UI change, the touch would also need to be aligned.
+Composer also supports changing the touch input orientation. As the UI changes, the touch would also need to be aligned to respond to touch events.
 
 To set orientation via graphics composer you will launch graphics composer.
 
