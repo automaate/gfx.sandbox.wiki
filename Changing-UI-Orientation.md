@@ -32,7 +32,7 @@ LE Display Driver Components contain configuration settings for a variety of dis
 
 To set orientation via an LE Display Driver Component. Click the LE Display Driver Component. For example, the image below illustrates the Configuration Options for ili9488 External Controller Component. 
 
-![Microchip Technology](orient_le_display_driver.png)
+![Microchip Technology](images/orient_controller_components.png)
 
 For specific configuration see the How-To guides below.
 
@@ -42,9 +42,14 @@ Legato Graphics Composer provides software orientation support for UI designs us
 
 Composer also supports changing the touch input orientation. As the UI changes, the touch would also need to be aligned to respond to touch events.
 
-To set orientation via graphics composer you will launch graphics composer.
+To set orientation via graphics composer you will launch graphics composer. 
 
 ![Microchip Technology](images/launch_composer.png)
+
+All settings can be found under **Project->Project Settings** menu option. You will use will the **Library Settings** and **Display Settings** options.
+
+![Microchip Technology](images/orient_proj_settings.png)
+
 
 # How-To Guides
 
