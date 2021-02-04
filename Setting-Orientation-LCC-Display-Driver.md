@@ -30,16 +30,6 @@ MHC can also be launched in stand-alone mode. Go to MHC folder directory (/<*Har
 
 ![Microchip Technology](images/run_standalone_mhc.png)
 
-![Microchip Technology](images/same70_config_db_setup.png)
-
-The following message will be displayed while the project is loaded into MPLAB X.
-
-![Microchip Technology](images/cnga_launching_configurator.png)
-
-The following will be displayed after project is loaded into MPLAB X.
-
-![Microchip Technology](images/cnga_project_graph1.png)
-
 ## Launch Composer
 
 Launch Composer from MPLABX. MHC is launched to enable the opening of Composer. All composer settings are independent of a display driver.
@@ -75,8 +65,6 @@ Select **Library Settings** tab. **Input Orientation** to **90** and **Software 
 ![Microchip Technology](images/generate_code_step2.png)
 
  Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
-
- MHC will create the project directory **legato_qs_e70_xu_tm4301b.X** and create all project Harmony3 files.
 
 # Build Quickstart
 

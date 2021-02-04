@@ -45,7 +45,7 @@ Click the **LE External Controller** component. Click **Configuration Options** 
 
 ## Launch Composer
 
-Composer will be used to set the UI display size to landscape. There is no need to change the library settings. They should remain at 0 orientation. The display controller is responsible for orientation. 
+Composer will be used to set the UI display size to landscape. There is no need to change the library settings, otherwise the library will attempt to override the display controller. Composer settings should remain at 0 orientation. The display controller is responsible for orientation. 
 
 ![Microchip Technology](images/lcug_launch_composer.png)
 
@@ -78,8 +78,6 @@ Select **Library Settings** tab. **Input Orientation** to **0** and **Software R
 ![Microchip Technology](images/generate_code_step2.png)
 
  Save configuration and generaton project. MHC will generate all required projects files including a skeleton application code. These files are located in the project. 
-
- MHC will create the project directory **legato_qs_e54_cult_cpro_parallel.X** and create all project Harmony3 files.
 
 # Build Quickstart
 
