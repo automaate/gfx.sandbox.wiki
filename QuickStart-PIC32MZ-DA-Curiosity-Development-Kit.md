@@ -71,24 +71,12 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 ![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the PIC32MZ DA Curiosity Development Kit.
 
-PIC32MZ DA Curiosity Development Kit is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. The connection, illustrated below, provides power and debug communication.
+PIC32MZ DA Curiosity Development Kit is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. 
 
-![](images/deep_dive_e70_connect.png)
+The final hardware setup is illustrated below. 
+
+![](images/mzda_hardware_connect.png)
  
-If your WQVGA display cable is connected to a interposer board, following these steps:
-
-* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used with the PIC32MZ DA Curiosity Development Kit.
-
-![Microchip Technology](images/quickstart_e70_display_back.png)
-
-* Release the ribbon cable from the interposer board. 
-* Release the black clamp on the J2 connector and turn the display over. 
-* Insert the ribbon cable into J2 and close the clamp.
-
-![Microchip Technology](images/quickstart_e70_ribbon_cable.png)
-
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the PIC32MZ DA Curiosity Development Kit.
-
 ## Create a new project
 
 1. Launch the **New Project** wizard. Select **File > New Project** from the main IDE menu.
@@ -130,13 +118,13 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 6. Launch MHC.
 
-![Microchip Technology](images/same70_launch_step.png)
+![Microchip Technology](images/wiki_launch_mhc.png)
 
 Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](images/cnga_launching_configurator.png)
 
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
@@ -197,7 +185,7 @@ This is a GFX enabled application. You will need to select a graphics library. F
 
 3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the Legato graphics library to the project graph.
 
-4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE LCC**.
+4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE GLCD**.
 
 ![Microchip Technology](images/mzda_legato_glcd.png)
 
@@ -320,7 +308,7 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 6. Navigate to the Projects tab to view the project tree structure.
 
-![Microchip Technology](images/same70_created_project_generated_code.png)
+![Microchip Technology](images/mzda_created_project_generated_code.png)
 
 ## Build, program and observe outputs
 
