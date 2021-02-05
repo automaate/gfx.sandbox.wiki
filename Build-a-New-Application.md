@@ -16,6 +16,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 
 * [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
 * [QuickStart on SAM E54 Curiosity Ultra Evaluation Kit + Curiosity Pro Display](QuickStart-on-SAME54-Curiosity-Ultra-Evaluation-Kit-CPRO)
+* [ QuickStart on PIC32MZ DA Curiosity Development Kit](QuickStart-PIC32MZ DA Curiosity-Development-Kit)
 
 ***
 
