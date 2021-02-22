@@ -15,7 +15,7 @@ The demonstration will render the following image on the display:
 
 # Contents
 
-The following bullets detail the steps necessary to create a solution for your board.
+The following list detail the steps necessary to create a solution for your board.
 
 * Get Materials
 * Create a new project
@@ -57,7 +57,7 @@ MPLAB X IDE v5.45, MPLAB XC32 Compiler v2.50, [Harmony Graphics v3.9.0](https://
 
 Configure the hardware as follows: 
 
-If your WQVGA display cable is connected to a interposer board, following these steps:
+If your WQVGA display cable is connected to a interposer board, follow these steps:
 
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used with the PIC32MZ DA Curiosity Development Kit.
 
@@ -71,9 +71,9 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 ![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the PIC32MZ DA Curiosity Development Kit.
 
-PIC32MZ DA Curiosity Development Kit is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. 
+PIC32MZ DA Curiosity Development Kit is connected to the display using the display ribbon cable. Programming requires a board to PC link using a standard USB A to micro-B cable. 
 
-The final hardware setup is illustrated below. 
+The final hardware setup is illustrated below:
 
 ![](images/mzda_hardware_connect.png)
  
@@ -97,7 +97,7 @@ The final hardware setup is illustrated below.
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**legato_qs_mzda_cu_tm4301b**” to create a **legato_qs_mzda_cu_tm4301b.X** folder.
-    * **Name**: Enter the project’s logical name as “**legato_quickstart_mzda_cu_wqvga**”. This is the name that will be shown from within the MPLAB X IDE.
+    * **Name**: Enter the project’s logical name as “**legato_quickstart_mzda_cu_wqvga**”. This is the name that will be shown in the MPLAB X IDE project pane.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
@@ -106,8 +106,8 @@ The final hardware setup is illustrated below.
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
-    * **Name**: Enter the configuration name as "glcd_rgba8888_mxt_mzda_intddr_cu".
-    * **Target Device**: Select “**PIC32MZ2064DAR176**” as the target device.
+    * **Name**: Enter the configuration name as **glcd_rgba8888_mxt_mzda_intddr_cu**.
+    * **Target Device**: Select **PIC32MZ2064DAR176** as the target device.
     * Click **Finish** to launch the MHC.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
@@ -329,9 +329,7 @@ The application should build and program successfully.
 
 # Review
 
-You have successfully created an application using MPLAB Harmony v3 on PIC32MZ DA Curiosity Development Kit. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
-
-Specifically, you used MPLAB® Harmony Configurator (MHC) to configure PIC32MZ DA Curiosity Development Kit. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
+You have successfully created an application using MPLAB Harmony v3 on PIC32MZ DA Curiosity Development Kit. Your application used all the fundamental elements that are used to build a graphics application. You used MPLAB® Harmony Configurator (MHC) to configure PIC32MZ DA Curiosity Development Kit. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module.
 
 # Summary
 
